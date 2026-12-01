@@ -3,10 +3,202 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Orlando CV</title>
+    <title>Luis Orlando Andrade Lemus - Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/landing.css">
 </head>
 <body>
-    <h1>Orlando CV</h1>
-    <p>Bienvenido a mi currículum vitae.</p>
+
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo">LOAL</a>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Sobre mi</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <a href="#" download class="btn-nav-cv">Descargar CV</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero principal -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-greeting">Hola, soy</p>
+                <div class="hero-name-wrapper">
+                    <h1 class="hero-title">Luis Orlando Andrade Lemus</h1>
+                </div>
+                <p class="hero-subtitle">Desarrollador WEB Full Stack</p>
+            </div>
+            <a href="#enfoque" class="scroll-down" aria-label="Bajar a la siguiente sección">↓</a>
+        </section>
+
+        <!-- Enfoque -->
+        <section id="enfoque" class="statement-section">
+            <h2 class="statement-headline">
+                Convierto ideas en experiencias digitales <span class="statement-highlight">claras, funcionales y memorables.</span>
+            </h2>
+            <hr class="statement-divider">
+            <div class="statement-columns">
+                <p>
+                    Combino desarrollo front-end y back-end para construir sistemas web y aplicaciones completas,
+                    desde la arquitectura de base de datos y lógica de negocio hasta la interfaz final en pantalla.
+                </p>
+                <p>
+                    Trabajo con enfoque en producto: código mantenible en PHP, Laravel y .NET, flujos claros para
+                    el usuario y soluciones pensadas para resolver operaciones reales.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sobre mí -->
+        <section id="sobre-mi" class="content-section">
+            <p class="section-tag">Perfil</p>
+            <h2 class="section-heading">Sobre mí</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Desarrollador Web Full Stack enfocado en crear plataformas administrativas robustas, 
+                        escalables y con interfaces limpias. Especializado en el ecosistema PHP y .NET, 
+                        transformando procesos operativos complejos en herramientas web intuitivas.
+                    </p>
+                    <p>
+                        Cuento con experiencia en diseño de bases de datos relacionales, control de accesos por roles, 
+                        automatización de notificaciones y despliegue en entornos de producción.
+                    </p>
+                </div>
+                <div>
+                    <h3 style="font-size: 1rem; margin-bottom: 1rem;">Stack Tecnológico</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">PHP 8</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Livewire</span>
+                        <span class="skill-tag">Filament</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">SQLServer</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">ASP.NET / .NET</span>
+                        <span class="skill-tag">Git & cPanel</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiencia -->
+        <section id="experiencia" class="content-section">
+            <p class="section-tag">Trayectoria</p>
+            <h2 class="section-heading">Experiencia</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">Diciembre 2025 - Actualidad</span>
+                    <h3 class="timeline-role">Desarrollador Web Full Stack</h3>
+                    <p class="timeline-company">Universidad UNIVER Guadalajara</p>
+                    <p class="timeline-desc">
+                        Desarrollo y mantenimiento de sistemas administrativos multi-rol utilizando Laravel, Filament, 
+                        Livewire y MySQL. Implementación de flujos de autorización, paneles de control y reportes automatizados.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">Junio 2025 - Diciembre 2025</span>
+                    <h3 class="timeline-role">Desarrollador Web Back-End</h3>
+                    <p class="timeline-company">Astrobie LLC</p>
+                    <p class="timeline-desc">
+                        Desarrollo y mantenimiento de sistemas administrativos multi-rol utilizando Laravel, Filament, 
+                        Livewire y MySQL. Implementación de flujos de autorización, paneles de control y reportes automatizados.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">Noviembre 2023 - 2026</span>
+                    <h3 class="timeline-role">Programador Independiente</h3>
+                    <p class="timeline-company">Orly Estudios</p>
+                    <p class="timeline-desc">
+                        Diseño y construcción de aplicaciones web en Laravel / ASP.NET y software de escritorio en .NET Framework 
+                        para la gestión operativa de pequeñas y medianas empresas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="projects-section">
+            <p class="section-tag">Áreas de trabajo</p>
+            <div class="projects-header">
+                <h2 class="projects-title">Proyectos.</h2>
+                <p class="projects-subtitle">
+                    Enfoques en los que participo y donde puedes explorar los proyectos específicos de cada área.
+                </p>
+            </div>
+
+            <div class="showcase-grid">
+                <a href="proyectos/desarrollo-web-institucional.html" class="showcase-card card-sage">
+                    <div class="showcase-top">
+                        <span>01</span>
+                        <span class="showcase-arrow">→</span>
+                    </div>
+                    <div>
+                        <p class="showcase-category">Portales, flujos y automatización</p>
+                        <h3>Desarrollo web institucional</h3>
+                        <p class="showcase-summary">Plataformas con roles, autorizaciones y avisos automáticos para organizaciones.</p>
+                    </div>
+                </a>
+
+                <a href="proyectos/sistemas-administrativos.html" class="showcase-card card-crimson">
+                    <div class="showcase-top">
+                        <span>02</span>
+                        <span class="showcase-arrow">→</span>
+                    </div>
+                    <div>
+                        <p class="showcase-category">Paneles, control y operación</p>
+                        <h3>Sistemas administrativos</h3>
+                        <p class="showcase-summary">Gestión de registros, permisos y tableros internos para el día a día.</p>
+                    </div>
+                </a>
+
+                <a href="proyectos/software-a-la-medida.html" class="showcase-card card-charcoal">
+                    <div class="showcase-top">
+                        <span>03</span>
+                        <span class="showcase-arrow">→</span>
+                    </div>
+                    <div>
+                        <p class="showcase-category">Web y escritorio según necesidad</p>
+                        <h3>Software a la medida</h3>
+                        <p class="showcase-summary">Aplicaciones adaptadas a procesos comerciales, ventas e inventarios.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contacto -->
+    <footer id="contacto" class="contact-footer">
+        <div class="contact-cta-row">
+            <div>
+                <p class="section-tag">Contacto</p>
+                <h2 class="contact-headline">Hagamos algo<br>extraordinario.</h2>
+            </div>
+            <a href="mailto:orlandoandradelemus@gmail.com" class="btn-write">
+                Escríbeme <span>→</span>
+            </a>
+        </div>
+
+        <div class="contact-bottom">
+            <span>Desarrollador WEB Full Stack</span>
+            <div class="contact-social">
+                <a href="https://github.com/LOrlandoAL" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/luis-orlando-andrade-lemus-383214288/" target="_blank" rel="noopener">LinkedIn</a>
+                <span>© 2026 Luis Orlando Andrade Lemus</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/landing.js"></script>
 </body>
 </html>
